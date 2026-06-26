@@ -1,0 +1,151 @@
+criminal_id,name,gender,age,photo_path,crime_type,ipc_sections,no_of_crimes,location_of_crime,date_of_last_crime,arrest_status,punishment_duration
+CRIM_001,Asha Nair,Female,24,Photos\f22101A0025.png,Kidnapping,"363, 364",3,"Nagpur, Maharashtra",2024-08-04,Wanted,Pending
+CRIM_002,Divya Khan,Female,46,Photos\f22101A0039.png,Theft,"379, 411",4,"Nagpur, Maharashtra",2025-09-15,Under Trial,Pending
+CRIM_003,Meena Joshi,Female,56,Photos\f22101A0046.png,Rioting,"147, 148",2,"Hyderabad, Telangana",2022-01-04,Under Trial,Pending
+CRIM_004,Kavita Nair,Female,27,Photos\f22101A0053.png,Domestic Violence,498,4,"Mumbai, Maharashtra",2023-03-05,Wanted,Pending
+CRIM_005,Lata Sharma,Female,18,Photos\f22101A0059.png,Assault,"352, 323",1,"Ahmedabad, Gujarat",2021-10-25,Wanted,Pending
+CRIM_006,Lata Pillai,Female,34,Photos\f22101A0070.png,Forgery,"465, 468",5,"Jaipur, Rajasthan",2023-12-28,Arrested,10 years
+CRIM_007,Asha Sharma,Female,39,Photos\f22101A0078.png,Cyber Crime,66,1,"Jaipur, Rajasthan",2024-10-26,Under Trial,Pending
+CRIM_008,Lata Patel,Female,35,Photos\f22101B0004.png,Kidnapping,"363, 364",5,"Lucknow, Uttar Pradesh",2023-07-02,Under Trial,Pending
+CRIM_009,Lata Das,Female,45,Photos\f22101B0011.png,Rioting,"147, 148",5,"Hyderabad, Telangana",2024-10-18,Wanted,Pending
+CRIM_010,Geeta Sharma,Female,22,Photos\f22101B0027.png,Domestic Violence,498,4,"Kolkata, West Bengal",2023-01-16,Under Trial,Pending
+CRIM_011,Neha Das,Female,42,Photos\f22101B0069.png,Kidnapping,"363, 364",4,"Mumbai, Maharashtra",2024-07-30,Arrested,7 years
+CRIM_012,Divya Reddy,Female,54,Photos\f22102A0014.png,Theft,"379, 411",4,"Ahmedabad, Gujarat",2024-12-31,Under Trial,Pending
+CRIM_013,Rekha Singh,Female,56,Photos\f22102A0029.png,Extortion,"383, 384",2,"Nagpur, Maharashtra",2020-12-10,Wanted,Pending
+CRIM_014,Rekha Patel,Female,38,Photos\f22102A0033.png,Burglary,"457, 380",5,"Jaipur, Rajasthan",2020-07-20,Wanted,Pending
+CRIM_015,Pooja Pillai,Female,58,Photos\f22102A0034.png,Drug Trafficking,"21, 22",2,"Nagpur, Maharashtra",2023-05-24,Under Trial,Pending
+CRIM_016,Neha Yadav,Female,58,Photos\f22102A0038.png,Rioting,"147, 148",2,"Indore, Madhya Pradesh",2020-09-22,Wanted,Pending
+CRIM_017,Pooja Das,Female,33,Photos\f22102A0047.png,Extortion,"383, 384",2,"Chennai, Tamil Nadu",2022-08-30,Under Trial,Pending
+CRIM_018,Asha Singh,Female,30,Photos\f22102A0049.png,Theft,"379, 411",1,"Mumbai, Maharashtra",2023-07-23,Under Trial,Pending
+CRIM_019,Kavita Patel,Female,46,Photos\f22102A0055.png,Domestic Violence,498,3,"Bengaluru, Karnataka",2021-02-21,Under Trial,Pending
+CRIM_020,Divya Pillai,Female,24,Photos\f22102A0059.png,Murder,302,5,"Indore, Madhya Pradesh",2023-12-24,Arrested,4 years
+CRIM_021,Meena Singh,Female,40,Photos\f22102A0061.png,Burglary,"457, 380",4,"Ahmedabad, Gujarat",2020-12-29,Under Trial,Pending
+CRIM_022,Pooja Patel,Female,51,Photos\f22102A0067.png,Theft,"379, 411",1,"Chennai, Tamil Nadu",2021-01-26,Under Trial,Pending
+CRIM_023,Pooja Joshi,Female,60,Photos\f22102A0068.png,Cyber Crime,66,4,Delhi,2025-04-08,Arrested,8 years
+CRIM_024,Priya Bansal,Female,24,Photos\f22102B0013.png,Forgery,"465, 468",2,"Kolkata, West Bengal",2022-06-08,Arrested,5 years
+CRIM_025,Sita Chopra,Female,26,Photos\f22102B0014.png,Forgery,"465, 468",5,"Kolkata, West Bengal",2022-12-13,Arrested,2 years
+CRIM_026,Anjali Kumar,Female,18,Photos\f22102B0016.png,Drug Trafficking,"21, 22",1,"Mumbai, Maharashtra",2022-05-16,Arrested,9 years
+CRIM_027,Anjali Nair,Female,53,Photos\f22102B0018.png,Assault,"352, 323",4,"Chennai, Tamil Nadu",2021-11-04,Under Trial,Pending
+CRIM_028,Komal Joshi,Female,52,Photos\f22102B0034.png,Cyber Crime,66,1,"Jaipur, Rajasthan",2022-11-12,Under Trial,Pending
+CRIM_029,Sneha Iyer,Female,24,Photos\f22102B0045.png,Cyber Crime,66,2,"Kolkata, West Bengal",2021-03-13,Wanted,Pending
+CRIM_030,Meena Khan,Female,20,Photos\f22102B0056.png,Murder,302,1,"Nagpur, Maharashtra",2023-04-14,Wanted,Pending
+CRIM_031,Komal Patel,Female,18,Photos\f22104A0016.png,Fraud,420,2,"Jaipur, Rajasthan",2025-08-09,Wanted,Pending
+CRIM_032,Asha Pillai,Female,20,Photos\f22104A0019.png,Domestic Violence,498,3,"Hyderabad, Telangana",2025-09-15,Arrested,10 years
+CRIM_033,Kavita Joshi,Female,33,Photos\f22104A0020.png,Murder,302,3,"Ahmedabad, Gujarat",2021-08-13,Wanted,Pending
+CRIM_034,Meena Iyer,Female,59,Photos\f22104A0021.png,Domestic Violence,498,5,"Ahmedabad, Gujarat",2021-07-12,Under Trial,Pending
+CRIM_035,Pooja Yadav,Female,37,Photos\f22104B0054.png,Domestic Violence,498,5,Delhi,2021-12-13,Wanted,Pending
+CRIM_036,Kavita Khan,Female,59,Photos\f22104B0071.png,Drug Trafficking,"21, 22",4,"Mumbai, Maharashtra",2022-05-18,Arrested,2 years
+CRIM_037,Lata Chopra,Female,38,Photos\f22105A0005.png,Fraud,420,4,"Pune, Maharashtra",2020-07-29,Under Trial,Pending
+CRIM_038,Sita Das,Female,26,Photos\f22105A0030.png,Kidnapping,"363, 364",4,"Jaipur, Rajasthan",2024-07-24,Arrested,7 years
+CRIM_039,Rani Nair,Female,27,Photos\f22105A0037.png,Assault,"352, 323",4,"Ahmedabad, Gujarat",2023-01-28,Wanted,Pending
+CRIM_040,Asha Khan,Female,23,Photos\f22105A0041.png,Murder,302,3,"Kolkata, West Bengal",2021-08-10,Under Trial,Pending
+CRIM_041,Sita Iyer,Female,26,Photos\f22105A0042.png,Murder,302,5,"Hyderabad, Telangana",2020-05-14,Wanted,Pending
+CRIM_042,Priya Singh,Female,27,Photos\f22105A0044.png,Assault,"352, 323",1,"Nagpur, Maharashtra",2024-09-29,Under Trial,Pending
+CRIM_043,Komal Reddy,Female,27,Photos\f22108A0025.png,Burglary,"457, 380",3,"Mumbai, Maharashtra",2021-07-16,Under Trial,Pending
+CRIM_044,Geeta Nair,Female,54,Photos\f22108A0071.png,Fraud,420,1,Delhi,2024-03-25,Under Trial,Pending
+CRIM_045,Rani Yadav,Female,49,Photos\f23102A0052.png,Extortion,"383, 384",2,Delhi,2020-10-01,Under Trial,Pending
+CRIM_046,Rani Joshi,Female,53,Photos\f23108A0014.png,Drug Trafficking,"21, 22",3,"Kolkata, West Bengal",2021-09-15,Under Trial,Pending
+CRIM_047,Anjali Reddy,Female,54,Photos\f23108A0027.png,Rioting,"147, 148",5,"Ahmedabad, Gujarat",2025-02-19,Arrested,3 years
+CRIM_048,Priya Patel,Female,46,Photos\f23108A0028.png,Theft,"379, 411",1,"Pune, Maharashtra",2023-04-04,Wanted,Pending
+CRIM_049,Sneha Joshi,Female,49,Photos\f23108A0036.png,Murder,302,5,"Ahmedabad, Gujarat",2022-10-11,Under Trial,Pending
+CRIM_050,Rekha Yadav,Female,50,Photos\f23108A0046.png,Rioting,"147, 148",3,"Indore, Madhya Pradesh",2025-01-05,Under Trial,Pending
+CRIM_051,Neha Chopra,Female,26,Photos\f23108A0057.png,Cyber Crime,66,2,Delhi,2020-09-20,Under Trial,Pending
+CRIM_052,Rekha Bansal,Female,28,Photos\f23108A0058.png,Burglary,"457, 380",1,"Hyderabad, Telangana",2025-08-08,Wanted,Pending
+CRIM_053,Anjali Yadav,Female,24,Photos\f23108A0060.png,Cyber Crime,66,4,Delhi,2022-02-10,Under Trial,Pending
+CRIM_054,Anjali Pillai,Female,57,Photos\f23108B0036.png,Extortion,"383, 384",4,"Ahmedabad, Gujarat",2022-04-15,Wanted,Pending
+CRIM_055,Kavita Pillai,Female,47,Photos\f23108B0050.png,Burglary,"457, 380",4,"Hyderabad, Telangana",2020-09-21,Wanted,Pending
+CRIM_056,Anjali Patel,Female,26,Photos\f23108B0071.png,Forgery,"465, 468",4,"Jaipur, Rajasthan",2021-04-27,Wanted,Pending
+CRIM_057,Neha Verma,Female,22,Photos\f24101A0015.png,Domestic Violence,498,1,"Lucknow, Uttar Pradesh",2024-05-21,Wanted,Pending
+CRIM_058,Rani Sharma,Female,48,Photos\f24101A0024.png,Murder,302,4,"Hyderabad, Telangana",2021-11-12,Arrested,6 years
+CRIM_059,Lata Verma,Female,35,Photos\f24101A0032.png,Drug Trafficking,"21, 22",3,"Pune, Maharashtra",2023-07-08,Under Trial,Pending
+CRIM_060,Anjali Das,Female,50,Photos\f24101A0045.png,Murder,302,4,"Bengaluru, Karnataka",2021-07-30,Arrested,7 years
+CRIM_061,Sita Yadav,Female,42,Photos\f24101A0068.png,Cyber Crime,66,3,"Chennai, Tamil Nadu",2024-09-19,Arrested,1 years
+CRIM_062,Anil Iyer,Male,54,Photos\m22101A0006.png,Kidnapping,"363, 364",2,"Mumbai, Maharashtra",2022-11-04,Wanted,Pending
+CRIM_063,Sanjay Singh,Male,18,Photos\m22101A0029.png,Drug Trafficking,"21, 22",3,"Ahmedabad, Gujarat",2023-03-21,Arrested,7 years
+CRIM_064,Naveen Bansal,Male,56,Photos\m22101A0031.png,Assault,"352, 323",2,"Pune, Maharashtra",2021-06-08,Under Trial,Pending
+CRIM_065,Naveen Yadav,Male,26,Photos\m22101A0043.png,Theft,"379, 411",1,"Lucknow, Uttar Pradesh",2024-12-30,Under Trial,Pending
+CRIM_066,Anil Yadav,Male,52,Photos\m22101A0054.png,Assault,"352, 323",5,Delhi,2021-10-06,Arrested,2 years
+CRIM_067,Ramesh Bansal,Male,24,Photos\m22101A0064.png,Forgery,"465, 468",2,"Indore, Madhya Pradesh",2024-06-25,Under Trial,Pending
+CRIM_068,Rohit Reddy,Male,41,Photos\m22101A0067.png,Kidnapping,"363, 364",4,"Pune, Maharashtra",2022-04-05,Wanted,Pending
+CRIM_069,Prakash Bansal,Male,50,Photos\m22101B0003.png,Drug Trafficking,"21, 22",1,"Lucknow, Uttar Pradesh",2021-03-10,Arrested,4 years
+CRIM_070,Sanjay Nair,Male,25,Photos\m22101B0029.png,Drug Trafficking,"21, 22",4,"Indore, Madhya Pradesh",2023-04-04,Under Trial,Pending
+CRIM_071,Rohit Iyer,Male,46,Photos\m22101B0036.png,Domestic Violence,498,3,"Hyderabad, Telangana",2025-08-13,Arrested,10 years
+CRIM_072,Anil Khan,Male,24,Photos\m22101B0043.png,Assault,"352, 323",4,"Bengaluru, Karnataka",2020-12-07,Wanted,Pending
+CRIM_073,Suresh Singh,Male,35,Photos\m22101B0055.png,Murder,302,2,"Jaipur, Rajasthan",2021-12-23,Arrested,7 years
+CRIM_074,Anil Kumar,Male,20,Photos\m22102A0007.png,Forgery,"465, 468",2,"Mumbai, Maharashtra",2022-08-04,Under Trial,Pending
+CRIM_075,Anil Chopra,Male,29,Photos\m22102A0009.png,Drug Trafficking,"21, 22",5,"Lucknow, Uttar Pradesh",2023-11-14,Arrested,4 years
+CRIM_076,Kiran Joshi,Male,31,Photos\m22102A0011.png,Forgery,"465, 468",2,"Mumbai, Maharashtra",2020-07-27,Arrested,9 years
+CRIM_077,Kiran Sharma,Male,29,Photos\m22102A0012.png,Murder,302,2,"Mumbai, Maharashtra",2023-09-16,Wanted,Pending
+CRIM_078,Suresh Patel,Male,18,Photos\m22102A0015.png,Drug Trafficking,"21, 22",3,"Jaipur, Rajasthan",2024-04-02,Wanted,Pending
+CRIM_079,Sunil Reddy,Male,55,Photos\m22102A0016.png,Assault,"352, 323",3,"Hyderabad, Telangana",2024-12-20,Under Trial,Pending
+CRIM_080,Ramesh Nair,Male,37,Photos\m22102A0017.png,Domestic Violence,498,1,"Jaipur, Rajasthan",2021-10-24,Under Trial,Pending
+CRIM_081,Kiran Patel,Male,32,Photos\m22102A0018.png,Rioting,"147, 148",2,"Kolkata, West Bengal",2023-09-13,Arrested,3 years
+CRIM_082,Rajesh Iyer,Male,58,Photos\m22102A0020.png,Forgery,"465, 468",3,"Lucknow, Uttar Pradesh",2022-08-17,Arrested,5 years
+CRIM_083,Sunil Yadav,Male,58,Photos\m22102A0023.png,Cyber Crime,66,2,Delhi,2021-08-03,Under Trial,Pending
+CRIM_084,Amit Bansal,Male,31,Photos\m22102A0024.png,Extortion,"383, 384",3,"Kolkata, West Bengal",2022-12-20,Wanted,Pending
+CRIM_085,Rajesh Sharma,Male,35,Photos\m22102A0025.png,Murder,302,4,"Ahmedabad, Gujarat",2021-01-05,Arrested,8 years
+CRIM_086,Manoj Iyer,Male,28,Photos\m22102A0027.png,Theft,"379, 411",3,"Ahmedabad, Gujarat",2024-11-28,Under Trial,Pending
+CRIM_087,Kiran Bansal,Male,21,Photos\m22102A0030.png,Domestic Violence,498,3,"Jaipur, Rajasthan",2025-08-10,Arrested,9 years
+CRIM_088,Ramesh Verma,Male,47,Photos\m22102A0031.png,Drug Trafficking,"21, 22",2,"Nagpur, Maharashtra",2023-05-03,Wanted,Pending
+CRIM_089,Sunil Nair,Male,32,Photos\m22102A0032.png,Assault,"352, 323",4,"Kolkata, West Bengal",2021-10-24,Arrested,4 years
+CRIM_090,Suresh Nair,Male,40,Photos\m22102A0036.png,Domestic Violence,498,3,"Chennai, Tamil Nadu",2021-07-24,Under Trial,Pending
+CRIM_091,Deepak Nair,Male,49,Photos\m22102A0039.png,Rioting,"147, 148",3,"Hyderabad, Telangana",2020-09-27,Under Trial,Pending
+CRIM_092,Sunil Joshi,Male,22,Photos\m22102A0040.png,Kidnapping,"363, 364",4,"Kolkata, West Bengal",2024-07-14,Under Trial,Pending
+CRIM_093,Prakash Joshi,Male,43,Photos\m22102A0041.png,Fraud,420,5,"Chennai, Tamil Nadu",2025-03-13,Arrested,4 years
+CRIM_094,Amit Sharma,Male,32,Photos\m22102A0048.png,Assault,"352, 323",5,"Indore, Madhya Pradesh",2021-05-06,Wanted,Pending
+CRIM_095,Deepak Kumar,Male,43,Photos\m22102A0050.png,Rioting,"147, 148",4,"Nagpur, Maharashtra",2022-09-02,Arrested,2 years
+CRIM_096,Prakash Yadav,Male,52,Photos\m22102A0051.png,Domestic Violence,498,4,"Chennai, Tamil Nadu",2023-09-06,Wanted,Pending
+CRIM_097,Sanjay Iyer,Male,53,Photos\m22102A0052.png,Theft,"379, 411",3,"Nagpur, Maharashtra",2020-08-09,Arrested,2 years
+CRIM_098,Rohit Bansal,Male,29,Photos\m22102A0054.png,Domestic Violence,498,1,"Jaipur, Rajasthan",2025-03-23,Arrested,10 years
+CRIM_099,Rajesh Bansal,Male,21,Photos\m22102A0056.png,Assault,"352, 323",5,"Hyderabad, Telangana",2022-11-08,Wanted,Pending
+CRIM_100,Rajesh Reddy,Male,26,Photos\m22102A0057.png,Kidnapping,"363, 364",2,"Kolkata, West Bengal",2024-03-13,Arrested,6 years
+CRIM_101,Amit Yadav,Male,57,Photos\m22102A0060.png,Cyber Crime,66,2,"Lucknow, Uttar Pradesh",2022-05-05,Wanted,Pending
+CRIM_102,Prakash Chopra,Male,27,Photos\m22102A0063.png,Theft,"379, 411",4,"Indore, Madhya Pradesh",2021-08-25,Arrested,9 years
+CRIM_103,Kiran Pillai,Male,57,Photos\m22102A0064.png,Forgery,"465, 468",2,"Bengaluru, Karnataka",2020-05-22,Arrested,3 years
+CRIM_104,Deepak Patel,Male,48,Photos\m22102A0065.png,Murder,302,1,"Nagpur, Maharashtra",2023-06-17,Wanted,Pending
+CRIM_105,Manoj Verma,Male,35,Photos\m22102A0066.png,Burglary,"457, 380",5,"Mumbai, Maharashtra",2024-10-03,Under Trial,Pending
+CRIM_106,Ramesh Pillai,Male,56,Photos\m22102A0069.png,Rioting,"147, 148",2,"Kolkata, West Bengal",2021-05-29,Arrested,7 years
+CRIM_107,Vijay Das,Male,56,Photos\m22102A0071.png,Cyber Crime,66,3,"Lucknow, Uttar Pradesh",2024-02-17,Under Trial,Pending
+CRIM_108,Arun Kumar,Male,21,Photos\m22102A0075.png,Drug Trafficking,"21, 22",3,"Mumbai, Maharashtra",2021-08-11,Arrested,4 years
+CRIM_109,Manoj Sharma,Male,59,Photos\m22102B0007.png,Assault,"352, 323",3,"Nagpur, Maharashtra",2021-12-19,Under Trial,Pending
+CRIM_110,Prakash Nair,Male,38,Photos\m22102B0009.png,Cyber Crime,66,4,"Hyderabad, Telangana",2021-02-27,Wanted,Pending
+CRIM_111,Arun Verma,Male,46,Photos\m22102B0031.png,Cyber Crime,66,3,"Ahmedabad, Gujarat",2022-02-13,Wanted,Pending
+CRIM_112,Deepak Singh,Male,58,Photos\m22102B0039.png,Cyber Crime,66,4,"Hyderabad, Telangana",2022-02-20,Under Trial,Pending
+CRIM_113,Amit Reddy,Male,37,Photos\m22102B0041.png,Extortion,"383, 384",1,Delhi,2020-09-24,Under Trial,Pending
+CRIM_114,Sunil Iyer,Male,18,Photos\m22102B0055.png,Cyber Crime,66,3,"Pune, Maharashtra",2025-06-01,Wanted,Pending
+CRIM_115,Rohit Yadav,Male,23,Photos\m22102B0060.png,Drug Trafficking,"21, 22",1,"Hyderabad, Telangana",2024-07-26,Arrested,8 years
+CRIM_116,Sunil Das,Male,60,Photos\m22104A0054.png,Domestic Violence,498,5,"Nagpur, Maharashtra",2022-08-20,Wanted,Pending
+CRIM_117,Rohit Singh,Male,53,Photos\m22104A0072.png,Assault,"352, 323",5,"Hyderabad, Telangana",2023-09-03,Under Trial,Pending
+CRIM_118,Deepak Das,Male,20,Photos\m22104B0029.png,Cyber Crime,66,3,"Jaipur, Rajasthan",2022-06-17,Under Trial,Pending
+CRIM_119,Arun Pillai,Male,38,Photos\m22104B0031.png,Rioting,"147, 148",5,"Chennai, Tamil Nadu",2020-11-29,Arrested,9 years
+CRIM_120,Amit Das,Male,21,Photos\m22105A0001.png,Assault,"352, 323",4,"Pune, Maharashtra",2021-09-07,Arrested,5 years
+CRIM_121,Prakash Reddy,Male,56,Photos\m22105A0063.png,Murder,302,4,"Kolkata, West Bengal",2025-03-08,Wanted,Pending
+CRIM_122,Manoj Joshi,Male,36,Photos\m22108A0011.png,Drug Trafficking,"21, 22",5,"Pune, Maharashtra",2025-03-03,Arrested,9 years
+CRIM_123,Ramesh Das,Male,38,Photos\m22108A0050.png,Kidnapping,"363, 364",4,"Ahmedabad, Gujarat",2021-01-20,Under Trial,Pending
+CRIM_124,Sanjay Pillai,Male,19,Photos\m22108A0056.png,Kidnapping,"363, 364",2,"Pune, Maharashtra",2020-06-04,Wanted,Pending
+CRIM_125,Anil Nair,Male,38,Photos\m22108A0058.png,Kidnapping,"363, 364",1,"Lucknow, Uttar Pradesh",2022-12-27,Under Trial,Pending
+CRIM_126,Vijay Iyer,Male,27,Photos\m22108A0077.png,Forgery,"465, 468",5,"Mumbai, Maharashtra",2020-05-08,Wanted,Pending
+CRIM_127,Arun Iyer,Male,32,Photos\m22108A0079.png,Rioting,"147, 148",4,"Nagpur, Maharashtra",2021-08-10,Wanted,Pending
+CRIM_128,Anil Singh,Male,23,Photos\m22108B0012.png,Assault,"352, 323",5,"Nagpur, Maharashtra",2025-06-20,Under Trial,Pending
+CRIM_129,Anil Bansal,Male,51,Photos\m23108B0060.png,Domestic Violence,498,5,"Nagpur, Maharashtra",2022-06-13,Wanted,Pending
+CRIM_130,Manoj Kumar,Male,39,Photos\m24101A0014.png,Murder,302,1,"Bengaluru, Karnataka",2021-07-23,Wanted,Pending
+CRIM_131,Sunil Verma,Male,60,Photos\m24101A0016.png,Burglary,"457, 380",1,Delhi,2025-02-20,Arrested,3 years
+CRIM_132,Sunil Patel,Male,37,Photos\m24101A0034.png,Assault,"352, 323",1,"Jaipur, Rajasthan",2022-12-01,Arrested,2 years
+CRIM_133,Suresh Sharma,Male,35,Photos\m24101A0057.png,Kidnapping,"363, 364",5,"Chennai, Tamil Nadu",2025-09-07,Under Trial,Pending
+CRIM_134,Deepak Khan,Male,37,Photos\m24101A0058.png,Kidnapping,"363, 364",5,"Lucknow, Uttar Pradesh",2021-11-28,Under Trial,Pending
+CRIM_135,Manoj Nair,Male,29,Photos\m24101A0079.png,Fraud,420,4,"Ahmedabad, Gujarat",2022-09-24,Wanted,Pending
+CRIM_136,Rani Sharma,Female,48,Photos\f24101A0024.png,Murder,302,4,"Hyderabad, Telangana",2021-11-12,Arrested,6 years
+CRIM_137,Deepak Khan,Male,37,Photos\m24101A0058.png,Kidnapping,"363, 364",5,"Lucknow, Uttar Pradesh",2021-11-28,Under Trial,Pending
+CRIM_138,Rani Yadav,Female,49,Photos\f23102A0052.png,Extortion,"383, 384",2,Delhi,2020-10-01,Under Trial,Pending
+CRIM_139,Sunil Nair,Male,32,Photos\m22102A0032.png,Assault,"352, 323",4,"Kolkata, West Bengal",2021-10-24,Arrested,4 years
+CRIM_140,Rohit Iyer,Male,46,Photos\m22101B0036.png,Domestic Violence,498,3,"Hyderabad, Telangana",2025-08-13,Arrested,10 years
+CRIM_141,Deepak Singh,Male,58,Photos\m22102B0039.png,Cyber Crime,66,4,"Hyderabad, Telangana",2022-02-20,Under Trial,Pending
+CRIM_142,Amit Reddy,Male,37,Photos\m22102B0041.png,Extortion,"383, 384",1,Delhi,2020-09-24,Under Trial,Pending
+CRIM_143,Sita Iyer,Female,26,Photos\f22105A0042.png,Murder,302,5,"Hyderabad, Telangana",2020-05-14,Wanted,Pending
+CRIM_144,Anil Singh,Male,23,Photos\m22108B0012.png,Assault,"352, 323",5,"Nagpur, Maharashtra",2025-06-20,Under Trial,Pending
+CRIM_145,Amit Bansal,Male,31,Photos\m22102A0024.png,Extortion,"383, 384",3,"Kolkata, West Bengal",2022-12-20,Wanted,Pending
+CRIM_146,Vijay Iyer,Male,27,Photos\m22108A0077.png,Forgery,"465, 468",5,"Mumbai, Maharashtra",2020-05-08,Wanted,Pending
+CRIM_147,Anil Khan,Male,24,Photos\m22101B0043.png,Assault,"352, 323",4,"Bengaluru, Karnataka",2020-12-07,Wanted,Pending
+CRIM_148,Amit Das,Male,21,Photos\m22105A0001.png,Assault,"352, 323",4,"Pune, Maharashtra",2021-09-07,Arrested,5 years
+CRIM_149,Deepak Patel,Male,48,Photos\m22102A0065.png,Murder,302,1,"Nagpur, Maharashtra",2023-06-17,Wanted,Pending
+CRIM_150,Rajesh Sharma,Male,35,Photos\m22102A0025.png,Murder,302,4,"Ahmedabad, Gujarat",2021-01-05,Arrested,8 years
